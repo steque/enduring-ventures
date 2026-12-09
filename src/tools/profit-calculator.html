@@ -1,0 +1,70 @@
+<header class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">创业工具箱</a><span class="sep">/</span>
+      <span>企业利润测算器</span>
+    </nav>
+    <p class="eyebrow">Toolkit · 04</p>
+    <h1>企业利润测算器</h1>
+    <p class="lede">把月销售额拆成成本、费用与利润，看看钱在哪一层被消耗掉。利润不是“收入减进货”，而是每一笔固定支出的结果。</p>
+    <div class="page-head__meta"><span>毛利与营业利润</span><span>本地计算</span><span>约 3 分钟</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool-intro">
+      <span><i class="dot"></i> 按月度口径填写</span>
+      <span><i class="dot"></i> 不含税费与折旧</span>
+      <span><i class="dot"></i> 支持保存与打印</span>
+    </div>
+
+    <div class="tool-shell" data-tool="profit-calculator">
+      <div>
+        <div class="tool-panel">
+          <h2>月度经营数据</h2>
+          <p class="panel-lede">用最近一个月的真实数据，而不是最好月份的回忆。</p>
+          <div class="field-grid">
+            <div class="field field--wide"><label>月销售额 <span class="hint">元/月（不含税）</span></label><input id="pRevenue" type="number" min="0" step="1000" value="200000" inputmode="numeric"></div>
+            <div class="field"><label>产品成本 <span class="hint">元/月</span></label><input id="pCogs" type="number" min="0" step="1000" value="90000" inputmode="numeric"><p class="field-hint">材料、采购、包装、物流。</p></div>
+            <div class="field"><label>人员工资与社保 <span class="hint">元/月</span></label><input id="pStaff" type="number" min="0" step="1000" value="45000" inputmode="numeric"></div>
+            <div class="field"><label>租金与物业 <span class="hint">元/月</span></label><input id="pRent" type="number" min="0" step="500" value="12000" inputmode="numeric"></div>
+            <div class="field"><label>营销与获客 <span class="hint">元/月</span></label><input id="pMkt" type="number" min="0" step="500" value="15000" inputmode="numeric"></div>
+            <div class="field"><label>其他费用 <span class="hint">元/月</span></label><input id="pOther" type="number" min="0" step="500" value="8000" inputmode="numeric"><p class="field-hint">水电、软件、差旅、财务代理。</p></div>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn--primary" type="button" data-save>保存数据</button>
+            <button class="btn btn--ghost" type="button" data-reset>重置</button>
+            <button class="btn btn--ghost" type="button" data-print>打印结果</button>
+          </div>
+          <p id="pStatus" class="field-hint" style="color:#a4442f;margin-top:14px;" hidden></p>
+        </div>
+
+        <div class="tool-panel">
+          <h2>计算过程</h2>
+          <div class="formula">
+            <div>毛利 = 销售额 − 产品成本</div>
+            <div>毛利率 = 毛利 ÷ 销售额</div>
+            <div>固定费用 = 人员 + 租金 + 营销 + 其他</div>
+            <div><strong>营业利润 = 毛利 − 固定费用</strong></div>
+            <div>利润率 = 营业利润 ÷ 销售额</div>
+          </div>
+          <p id="pFormula" class="field-hint" style="margin-top:14px;">等待输入</p>
+          <p class="field-hint">未计入税费、折旧、利息与一次性投入。若需要更完整的口径，请使用财务报表或咨询会计师。</p>
+        </div>
+      </div>
+
+      <aside class="tool-result" aria-live="polite">
+        <p class="eyebrow is-light">月度毛利</p>
+        <div id="pGross" style="font-family:var(--font-serif);font-size:34px;line-height:1.2;color:#fff;margin:8px 0 2px;">—</div>
+        <p style="font-size:11.5px;color:#9fb0bd;margin:0 0 18px;">毛利率 <b id="pGrossRate" style="color:var(--gold-bright);font-weight:500;">—</b></p>
+        <p style="font-size:11px;color:var(--gold-bright);margin:0 0 4px;">月度营业利润</p>
+        <div id="pOp" style="font-family:var(--font-serif);font-size:26px;color:#fff;margin-bottom:2px;">—</div>
+        <p style="font-size:11.5px;color:#9fb0bd;margin:0 0 18px;">利润率 <b id="pOpRate" style="color:var(--gold-bright);font-weight:500;">—</b></p>
+        <div id="pBars"></div>
+        <p style="font-size:11px;line-height:1.7;color:#9fb0bd;margin:18px 0 0;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;">教学测算，不代表任何行业平均水平，也不构成投资建议。</p>
+      </aside>
+    </div>
+  </div>
+</section>

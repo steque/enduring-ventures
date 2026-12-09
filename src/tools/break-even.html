@@ -1,0 +1,67 @@
+<header class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">创业工具箱</a><span class="sep">/</span>
+      <span>盈亏平衡计算器</span>
+    </nav>
+    <p class="eyebrow">Toolkit · 03</p>
+    <h1>盈亏平衡计算器</h1>
+    <p class="lede">在卖出多少件、做到多少销售额之前，你一直在亏钱。先算清这个数字，再决定要不要租更大的场地、招更多的人。</p>
+    <div class="page-head__meta"><span>显示完整公式</span><span>本地计算</span><span>约 2 分钟</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool-intro">
+      <span><i class="dot"></i> 固定成本按月度填写</span>
+      <span><i class="dot"></i> 单位变动成本含材料与提成</span>
+      <span><i class="dot"></i> 不包含税费与折旧</span>
+    </div>
+
+    <div class="tool-shell" data-tool="break-even">
+      <div>
+        <div class="tool-panel">
+          <h2>输入三个数字</h2>
+          <p class="panel-lede">固定成本是不随销量变化的支出；单位变动成本是每多卖一件就多发生的成本。</p>
+          <div class="field-grid">
+            <div class="field field--wide"><label>月固定成本 <span class="hint">元/月</span></label><input id="eFixed" type="number" min="0" step="1000" value="30000" inputmode="numeric"><p class="field-hint">房租、底薪、软件订阅、固定服务费等。</p></div>
+            <div class="field"><label>单位售价 <span class="hint">元/件</span></label><input id="ePrice" type="number" min="0" step="1" value="120" inputmode="numeric"></div>
+            <div class="field"><label>单位变动成本 <span class="hint">元/件</span></label><input id="eVariable" type="number" min="0" step="1" value="55" inputmode="numeric"><p class="field-hint">材料、包装、物流、按单提成。</p></div>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn--primary" type="button" data-save>保存数据</button>
+            <button class="btn btn--ghost" type="button" data-reset>重置</button>
+            <button class="btn btn--ghost" type="button" data-print>打印结果</button>
+          </div>
+          <p id="eWarn" class="field-hint" style="color:#a4442f;margin-top:14px;" hidden></p>
+        </div>
+
+        <div class="tool-panel">
+          <h2>计算过程</h2>
+          <div class="formula">
+            <div>单位贡献毛利 = 单位售价 − 单位变动成本</div>
+            <div>贡献毛利率 = 单位贡献毛利 ÷ 单位售价</div>
+            <div><strong>保本销量 = 固定成本 ÷ 单位贡献毛利</strong></div>
+            <div>保本销售额 = 保本销量 × 单位售价</div>
+          </div>
+          <p id="eFormula" class="field-hint" style="margin-top:14px;">等待输入</p>
+          <p class="field-hint">若单位贡献毛利小于或等于零，无论卖多少都无法保本。此时应先调整价格或成本结构。</p>
+        </div>
+      </div>
+
+      <aside class="tool-result" aria-live="polite">
+        <p class="eyebrow is-light">单位贡献毛利</p>
+        <div id="eContribution" style="font-family:var(--font-serif);font-size:38px;line-height:1.2;color:#fff;margin:8px 0 2px;">—</div>
+        <p style="font-size:11.5px;color:#9fb0bd;margin:0 0 18px;">贡献毛利率 <b id="eRate" style="color:var(--gold-bright);font-weight:500;">—</b></p>
+        <p style="font-size:11px;color:var(--gold-bright);margin:0 0 4px;">月保本销量</p>
+        <div id="eUnits" style="font-family:var(--font-serif);font-size:24px;color:#fff;margin-bottom:14px;">—</div>
+        <p style="font-size:11px;color:var(--gold-bright);margin:0 0 4px;">月保本销售额</p>
+        <div id="eRevenue" style="font-family:var(--font-serif);font-size:24px;color:#fff;margin-bottom:18px;">—</div>
+        <div id="eBars"></div>
+        <p style="font-size:11px;line-height:1.7;color:#9fb0bd;margin:18px 0 0;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;">教学示例，不含税费、折旧、利息与一次性投入摊销。</p>
+      </aside>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+<section class="error-page">
+  <div class="wrap">
+    <div class="error-code" aria-hidden="true">404</div>
+    <p class="eyebrow" style="justify-content:center;">Page Not Found</p>
+    <h1>这一页没有找到</h1>
+    <p>链接可能已经更新，或者地址输入有误。你可以返回首页，或直接进入八个行业研究与创业工具箱。</p>
+    <div class="error-links">
+      <a class="btn btn--navy" href="index.html">返回首页</a>
+      <a class="btn btn--ghost" href="industries/index.html">八大行业研究</a>
+      <a class="btn btn--ghost" href="tools/index.html">创业工具箱</a>
+    </div>
+    <p style="margin-top:30px;font-size:12px;">找不到具体内容？使用顶部搜索（快捷键 Ctrl / ⌘ + K）输入关键词。</p>
+  </div>
+</section>
+
+<script>
+/* 404 会响应任意深层路径，按部署子目录重写相对链接 */
+(function () {
+  var path = location.pathname;
+  var marker = "/enduring-ventures/";
+  var i = path.indexOf(marker);
+  var base = i > -1 ? path.slice(0, i + marker.length) : "/";
+  document.documentElement.setAttribute("data-base", base);
+  var nodes = document.querySelectorAll("a[href], img[src], link[href], script[src]");
+  for (var n = 0; n < nodes.length; n++) {
+    var el = nodes[n];
+    var attr = el.tagName === "A" || el.tagName === "LINK" ? "href" : "src";
+    var v = el.getAttribute(attr);
+    if (!v || /^(?:[a-z]+:|\/\/|#)/i.test(v) || v.charAt(0) === "/") continue;
+    el.setAttribute(attr, base + v);
+  }
+})();
+</script>

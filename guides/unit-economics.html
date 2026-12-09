@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-base="../" data-page="guides/unit-economics.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何计算单位经济模型 · 基业长青 · 创业与传承研究院</title>
+<meta name="description" content="单位经济模型回答一个问题：卖出一单，扣除全部相关成本后，是否真的赚钱。本文给出计算模板与三个常见陷阱。">
+<link rel="canonical" href="https://yuxinrun.github.io/enduring-ventures/guides/unit-economics.html">
+<meta name="theme-color" content="#0b1d2e">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="基业长青 · 创业与传承研究院">
+<meta property="og:title" content="如何计算单位经济模型 · 基业长青 · 创业与传承研究院">
+<meta property="og:description" content="单位经济模型回答一个问题：卖出一单，扣除全部相关成本后，是否真的赚钱。本文给出计算模板与三个常见陷阱。">
+<meta property="og:url" content="https://yuxinrun.github.io/enduring-ventures/guides/unit-economics.html">
+<meta property="og:image" content="https://yuxinrun.github.io/enduring-ventures/assets/images/industry-ai.jpg">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何计算单位经济模型 · 基业长青 · 创业与传承研究院">
+<meta name="twitter:description" content="单位经济模型回答一个问题：卖出一单，扣除全部相关成本后，是否真的赚钱。本文给出计算模板与三个常见陷阱。">
+<meta name="twitter:image" content="https://yuxinrun.github.io/enduring-ventures/assets/images/industry-ai.jpg">
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+<script>(function(){try{var t=localStorage.getItem("ev-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "如何计算单位经济模型", "description": "单位经济模型回答一个问题：卖出一单，扣除全部相关成本后，是否真的赚钱。本文给出计算模板与三个常见陷阱。", "datePublished": "2026-11-22", "dateModified": "2026-12-09", "inLanguage": "zh-CN", "author": {"@type": "Organization", "name": "基业长青 · 创业与传承研究院"}, "publisher": {"@type": "Organization", "name": "基业长青 · 创业与传承研究院"}, "image": "https://yuxinrun.github.io/enduring-ventures/assets/images/industry-ai.jpg", "mainEntityOfPage": "https://yuxinrun.github.io/enduring-ventures/guides/unit-economics.html", "articleSection": "实操指南"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://yuxinrun.github.io/enduring-ventures/"}, {"@type": "ListItem", "position": 2, "name": "实操指南", "item": "https://yuxinrun.github.io/enduring-ventures/guides/index.html"}, {"@type": "ListItem", "position": 3, "name": "如何计算单位经济模型"}]}]}</script>
+</head>
+<body class="article-page">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress-rail" aria-hidden="true"><span></span></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="utility-bar">
+    <div class="wrap utility-inner">
+      <p class="utility-note"><span class="dot"></span>独立商业研究 · 数据核查至 2026.12.09 · 内容不构成投资建议</p>
+      <p class="utility-links"><a href="../about.html#method">研究方法</a><span>/</span><a href="../about.html#disclaimer">免责声明</a><span>/</span><a href="../sitemap.xml">站点地图</a></p>
+    </div>
+  </div>
+  <div class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html" aria-label="基业长青 · 创业与传承研究院 首页">
+        <span class="brand-mark" aria-hidden="true">EV</span>
+        <span class="brand-text"><strong>基业长青</strong><em>Enduring Ventures · 研究院</em></span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <ul><li class="has-menu"><a href="../industries/index.html">行业研究<svg class="caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m3 4.5 3 3 3-3"></path></svg></a><div class="mega"><div class="mega-group"><h3>技术与产业升级</h3><a href="../industries/agriculture.html"><span>04</span>现代农业与食品供应链</a><a href="../industries/ai-services.html"><span>02</span>人工智能与企业数字化服务</a><a href="../industries/elderly-care.html"><span>03</span>银发经济与专业养老服务</a><a href="../industries/energy.html"><span>06</span>新能源与节能环保</a></div><div class="mega-group"><h3>民生、消费与服务</h3><a href="../industries/healthy-food.html"><span>05</span>健康食品与专业消费品</a><a href="../industries/manufacturing.html"><span>01</span>工业智能化与先进制造</a><a href="../industries/supply-chain.html"><span>07</span>专业供应链与现代物流</a><a href="../industries/vocational-education.html"><span>08</span>职业技能与产业人才服务</a></div><div class="mega-aside"><p>八份行业深度报告，覆盖定义、客户、竞争、财务、风险与传承。</p><a class="text-link" href="../industries/index.html">研究总览</a></div></div></li><li class=""><a href="../projects/index.html">项目库</a></li><li class=""><a href="../guides/index.html">实操指南</a></li><li class=""><a href="../business-models/index.html">商业模式</a></li><li class=""><a href="../management/index.html">经营管理</a></li><li class=""><a href="../succession/index.html">传承研究</a></li><li class=""><a href="../about.html">关于</a></li></ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-open-search aria-label="搜索站内内容" title="搜索（Ctrl / ⌘ + K）"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg></button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色模式" title="深色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg>
+        </button>
+        <a class="btn btn--navy btn--sm" href="../tools/index.html">创业工具箱</a>
+        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="打开导航菜单">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><button class="sub-toggle" type="button" aria-expanded="false" aria-controls="mobileSub"><span>行业研究</span><span class="sub-caret" aria-hidden="true">+</span></button><ul class="mobile-sub" id="mobileSub"><li><a href="../industries/index.html"><span>总览</span>八大行业深度研究</a></li><li><a href="../industries/agriculture.html"><span>04</span>现代农业与食品供应链</a></li><li><a href="../industries/ai-services.html"><span>02</span>人工智能与企业数字化服务</a></li><li><a href="../industries/elderly-care.html"><span>03</span>银发经济与专业养老服务</a></li><li><a href="../industries/energy.html"><span>06</span>新能源与节能环保</a></li><li><a href="../industries/healthy-food.html"><span>05</span>健康食品与专业消费品</a></li><li><a href="../industries/manufacturing.html"><span>01</span>工业智能化与先进制造</a></li><li><a href="../industries/supply-chain.html"><span>07</span>专业供应链与现代物流</a></li><li><a href="../industries/vocational-education.html"><span>08</span>职业技能与产业人才服务</a></li></ul></li><li><a href="../projects/index.html">项目库</a></li><li><a href="../guides/index.html">实操指南</a></li><li><a href="../business-models/index.html">商业模式</a></li><li><a href="../management/index.html">经营管理</a></li><li><a href="../succession/index.html">传承研究</a></li><li><a href="../about.html">关于</a></li>
+      <li class="mobile-cta"><a class="btn btn--navy" href="../tools/index.html">进入创业工具箱</a></li>
+      <li class="mobile-meta">数据核查至 2026.12.09 · 内容仅供研究参考</li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<article>
+
+<header class="article-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="../guides/index.html">实操指南</a><span class="sep">/</span><span aria-current="page">如何计算单位经济模型</span></nav>
+    <div class="article-kicker">实操指南<span class="sep">/</span>每一单是否赚钱</div>
+    <h1>如何计算单位经济模型</h1>
+    <p class="article-summary">单位经济模型回答一个问题：卖出一单，扣除全部相关成本后，是否真的赚钱。本文给出计算模板与三个常见陷阱。</p>
+    
+<div class="article-meta">
+  <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg> 阅读约 <b>4 分钟</b></span>
+  <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"></rect><path d="M8 3v4M16 3v4M3 10h18"></path></svg> 更新于 <b>2026-11-22</b></span>
+  <span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"></path></svg> 数据核查至 <b>2026-12-09</b></span>
+  <span class="spacer"></span>
+  <span class="meta-actions">
+    <button class="btn btn--ghost btn--sm" type="button" data-copy-link><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1"></rect><path d="M5 15V5a1 1 0 0 1 1-1h10"></path></svg> 复制链接</button>
+    <button class="btn btn--ghost btn--sm" type="button" data-print><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-7h16v7h-2"></path><rect x="7" y="14" width="10" height="7"></rect></svg> 打印</button>
+  </span>
+</div>
+
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="article-figure">
+    <img src="../assets/images/industry-ai.jpg" alt="团队在白板上拆解单笔订单的收入与成本" width="1200" height="750" loading="eager" decoding="async">
+    <figcaption><span>研究示意图</span><span>Enduring Ventures 原创矢量示意图</span></figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="article-layout">
+    <div class="article-body">
+      <div class="takeaways"><h2>核心结论</h2><ul><li>单位经济模型不算清楚，增长只会放大亏损。</li><li>变动成本要包含交付、售后、支付与物流，而不只是材料。</li><li>CAC 应按“获得一个付费客户”计算，而不是一条线索。</li><li>LTV 要用毛利计算，不能用收入。</li><li>单位经济为负时，先修模型，再谈规模。</li></ul></div>
+      <h2 id="s1">单位经济模型是什么</h2>
+<p>单位经济模型（Unit Economics）衡量“一个客户或一笔订单”是否赚钱。它把生意拆成最小的盈利单元，避免被总收入掩盖亏损。基本公式：单位贡献毛利 = 客单价 − 变动成本；客户终身价值（LTV）= 客单价 × 毛利率 × 复购次数；健康标准通常是 LTV / CAC ≥ 3，且回本周期短于 12 个月。</p>
+<h2 id="s2">计算模板</h2>
+<div class="table-scroll"><table><thead><tr><th>项目</th><th>示例（教学假设）</th><th>说明</th></tr></thead><tbody><tr><td>客单价</td><td>3000 元</td><td>不含税</td></tr><tr><td>直接材料/人力</td><td>1200 元</td><td>随订单变化</td></tr><tr><td>交付与物流</td><td>300 元</td><td>安装、配送</td></tr><tr><td>售后与返工</td><td>150 元</td><td>按历史比例</td></tr><tr><td>支付与渠道费</td><td>90 元</td><td>平台佣金、手续费</td></tr><tr><td>单位贡献毛利</td><td>1260 元</td><td>客单价减上述成本</td></tr><tr><td>获客成本 CAC</td><td>800 元</td><td>销售与营销 ÷ 新客户</td></tr><tr><td>首单净贡献</td><td>460 元</td><td>贡献毛利减 CAC</td></tr><tr><td>年复购次数</td><td>2 次</td><td>按历史数据</td></tr><tr><td>LTV（毛利口径）</td><td>2520 元</td><td>贡献毛利 × 复购次数</td></tr></tbody></table></div>
+<div class="callout"><span class="callout__label">示例说明</span><p>以上数字仅用于演示计算方法，不代表任何行业真实水平。</p></div>
+<h2 id="s3">三个常见陷阱</h2>
+<p><strong>漏算售后成本：</strong> 只看材料与人工，忽略退换货、维修与客服，导致账面毛利虚高。<strong>CAC 算错：</strong> 用“线索成本”代替“付费客户成本”，忽略转化率，实际获客成本可能高出数倍。<strong>LTV 用收入计算：</strong> 收入不等于毛利，用收入算 LTV 会严重高估客户价值。</p>
+<h2 id="s4">关键公式与测算示例</h2>
+<p><strong>公式 1：单客毛利。</strong> <code>单客毛利 = 客单价 − 变动成本（采购、履约、支付、售后）</code></p>
+<p><strong>公式 2：首单贡献。</strong> <code>首单贡献 = 单客毛利 − 获客成本（CAC）</code></p>
+<p><strong>公式 3：回本订单数。</strong> <code>回本订单数 = CAC ÷ 单客毛利</code></p>
+<p><strong>公式 4：客户终身价值。</strong> <code>LTV = 单客毛利 × 年购买次数 × 平均留存年数</code></p>
+<p><strong>示例假设（教学示例）：</strong> 客单价 3,000 元，变动成本 1,800 元，CAC 500 元，年均购买 4 次，平均留存 3 年。</p>
+<p><strong>计算过程：</strong> 单客毛利 = 1,200 元（毛利率 40%）；首单贡献 = 1,200 − 500 = <strong>700 元</strong>；回本订单数 = 500 ÷ 1,200 = <strong>0.42 单</strong>，首单即回本；LTV = 1,200 × 4 × 3 = <strong>14,400 元</strong>；LTV/CAC = 28.8。</p>
+<p><strong>读法：</strong> 单位经济模型为正，不代表公司赚钱：它只说明“每多做一单，是否多赚一点”。固定成本要靠规模摊薄，而规模又需要现金支撑。</p>
+<p><strong>常见漏算：</strong> 退货与退款、客服与售后工时、支付通道费、赠品与运费、销售提成，这五项不进入变动成本，模型就会系统性偏乐观。</p>
+<h2 id="s5">执行清单</h2>
+<ul><li>[ ] 明确单位是“一单”还是“一个客户/月”；</li><li>[ ] 列出全部变动成本，含售后与渠道费；</li><li>[ ] 计算单位贡献毛利；</li><li>[ ] 用付费客户数计算 CAC；</li><li>[ ] 用毛利口径计算 LTV；</li><li>[ ] 测算 CAC 回收周期；</li><li>[ ] 做降价 10% 的敏感性分析；</li><li>[ ] 每季度用实际数据更新模型。</li></ul>
+<h2 id="s6">常见错误</h2>
+<ul><li><strong>把固定成本摊进单位成本：</strong> 混淆了决策成本与期间费用。</li><li><strong>忽略账期资金成本：</strong> 60 天账期意味着资金占用。</li><li><strong>用平均值掩盖分化：</strong> 不同客户群体的单位经济可能差异巨大。</li><li><strong>只算首单：</strong> 忽略复购与留存，低估长期价值。</li><li><strong>模型为负仍扩张：</strong> 用融资掩盖单位亏损。</li><li><strong>从不更新假设：</strong> 成本与价格变化后，模型已失效。</li></ul>
+<h2 id="s7">模型为负时怎么办</h2>
+<p>按影响大小依次调整：提高价格、降低获客成本、减少交付成本、提高复购、剔除亏损客户群。如果调整后仍为负，说明生意结构有问题。此时扩大规模只会更快消耗现金。</p>
+      
+<section class="sources" id="sources">
+  <h2>参考资料与数据说明</h2>
+  <p>下列资料用于本报告的事实核查与背景研究。除标注为“官方统计”的数据外，文中规模、增速、成本与回报均为研究估算或教学示例，不应视为对具体项目的承诺。最后核查日期：2026-12-09。</p>
+  <ol><li><div class="source-card"><h3><a href="https://www.mof.gov.cn/" target="_blank" rel="noopener noreferrer">财政部：《小企业会计准则》（财会〔2011〕17号）</a></h3><span class="badge-type badge-type--official">官方资料</span><span class="src-meta">财政部 · 数据年份 2011 · 发布 2011-10-18 · 核查 2026-12-09</span></div></li><li><div class="source-card"><h3><a href="https://www.chinatax.gov.cn/" target="_blank" rel="noopener noreferrer">国家税务总局：小微企业税费优惠政策</a></h3><span class="badge-type badge-type--official">官方资料</span><span class="src-meta">国家税务总局 · 数据年份 2024 · 发布 2024 · 核查 2026-12-09</span></div></li><li><div class="source-card"><h3><a href="https://www.stats.gov.cn/sj/" target="_blank" rel="noopener noreferrer">国家统计局：工业与服务业价格数据</a></h3><span class="badge-type badge-type--official">官方统计</span><span class="src-meta">国家统计局 · 数据年份 2024 · 发布 2024 · 核查 2026-12-09</span></div></li></ol>
+</section>
+
+      <div class="article-foot">
+        <div style="margin:2.2em 0 2em;"><div class="prev-next"><a href="cashflow-management.html"><span class="label">← 上一篇</span><span class="title">如何管理经营现金流</span></a><a href="inventory-cash.html"><span class="label">下一篇 →</span><span class="title">如何管理库存与账期</span></a></div></div>
+        <section class="sources" style="border-top:0;margin-top:2.4em;">
+          <h2>继续研究</h2>
+          <p>与本篇主题相关的延伸阅读。</p>
+          <div class="related-grid"><a class="related-card" href="../guides/pricing-strategy.html"><div class="kicker">实操指南</div><h3>如何确定产品价格</h3></a><a class="related-card" href="../guides/cashflow-management.html"><div class="kicker">实操指南</div><h3>如何管理经营现金流</h3></a><a class="related-card" href="../guides/customer-retention.html"><div class="kicker">实操指南</div><h3>如何让客户持续复购</h3></a></div>
+        </section>
+      </div>
+    </div>
+    <aside class="article-side">
+      <div class="side-box side-box--toc">
+        <h2>本页目录</h2>
+        <ol class="toc"><li><a href="#s1">单位经济模型是什么</a></li><li><a href="#s2">计算模板</a></li><li><a href="#s3">三个常见陷阱</a></li><li><a href="#s4">关键公式与测算示例</a></li><li><a href="#s5">执行清单</a></li><li><a href="#s6">常见错误</a></li><li><a href="#s7">模型为负时怎么办</a></li></ol>
+        <div class="toc-progress"><span>阅读位置</span><b>01 / 07</b></div>
+      </div>
+      <div class="side-box side-box--facts">
+        <h2>报告概要</h2>
+        <ul class="side-facts">
+          <li><span class="k">所属栏目</span><span class="v">实操指南</span></li>
+          <li><span class="k">核心公式</span><span class="v">客单价 − 变动成本 − 获客成本</span></li><li><span class="k">关键比值</span><span class="v">LTV / CAC &gt; 3</span></li><li><span class="k">计算周期</span><span class="v">按月或按单</span></li><li><span class="k">常见陷阱</span><span class="v">漏算售后与账期成本</span></li>
+          <li><span class="k">最后核查</span><span class="v">2026-12-09</span></li>
+        </ul>
+      </div>
+      
+      <div class="side-box">
+        <h2>相关研究</h2>
+        <ul class="side-links"><li><a href="../guides/pricing-strategy.html"><span class="num">实操</span>如何确定产品价格</a></li><li><a href="../guides/cashflow-management.html"><span class="num">实操</span>如何管理经营现金流</a></li><li><a href="../guides/customer-retention.html"><span class="num">实操</span>如何让客户持续复购</a></li></ul>
+      </div>
+      <div class="side-box side-box--cta">
+        <h2>用工具验证你的想法</h2>
+        <p style="font-size:12.5px;line-height:1.75;color:var(--muted);margin:0 0 12px;">把研究结论代入计算器，检查资金、盈亏与现金流是否成立。</p>
+        <a class="btn btn--navy btn--sm" href="../tools/index.html">打开创业工具箱</a>
+      </div>
+    </aside>
+  </div>
+</div>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html">
+          <span class="brand-mark" aria-hidden="true">EV</span>
+          <span class="brand-text"><strong>基业长青</strong><em>Enduring Ventures</em></span>
+        </a>
+        <p class="footer-motto">Build Businesses. Create Legacies.</p>
+        <p class="footer-desc">研究中国创业机会、企业经营与家族传承。我们相信，值得经营三十年的事业，来自对需求的耐心理解与对组织的长期建设。</p>
+      </div>
+      <div class="footer-col">
+        <h3>研究</h3>
+        <ul>
+          <li><a href="../industries/index.html">八大行业研究</a></li>
+          <li><a href="../projects/index.html">细分项目库</a></li>
+          <li><a href="../business-models/index.html">商业模式与财务</a></li>
+          <li><a href="../management/index.html">企业经营管理</a></li>
+          <li><a href="../succession/index.html">家族企业传承</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>知识</h3>
+        <ul>
+          <li><a href="../guides/index.html">创业实操指南</a></li>
+          <li><a href="../tools/index.html">创业工具箱</a></li>
+          <li><a href="../about.html">关于与研究方法</a></li>
+          <li><a href="../about.html#sources">政策与资料来源</a></li>
+          <li><a href="../sitemap.xml">站点地图</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>专题</h3>
+        <ul>
+          <li><a href="../industries/manufacturing.html">工业智能化</a></li>
+          <li><a href="../industries/ai-services.html">AI 与企业服务</a></li>
+          <li><a href="../industries/elderly-care.html">银发经济</a></li>
+          <li><a href="../succession/index.html">代际传承路线图</a></li>
+          <li><a href="../projects/factory-ai-retrofit.html">工厂 AI 改造</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <strong>免责声明：</strong>本站内容为商业研究与教育性信息，不构成投资、法律、税务或会计意见。文中涉及的启动资金、收入、成本与回报区间，除明确标注为官方统计外，均为研究估算或教学示例，不代表任何具体项目的实际结果。政策与法规可能变化，请以主管部门最新公布的正式文件为准；涉及具体交易与合规事项，请咨询持证专业人士。
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> 基业长青 · 创业与传承研究院 · 内容更新至 2026-12-09</p>
+      <p>Build Businesses. Create Legacies. · <a href="../about.html#method">研究方法</a> · <a href="https://github.com/yuxinrun/enduring-ventures" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/search-index.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+
+</body>
+</html>

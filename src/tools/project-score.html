@@ -1,0 +1,68 @@
+<header class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">创业工具箱</a><span class="sep">/</span>
+      <span>项目综合评分器</span>
+    </nav>
+    <p class="eyebrow">Toolkit · 01</p>
+    <h1>创业项目综合评分器</h1>
+    <p class="lede">从八个维度给你的想法打分，看看短板在哪里。评分不能预测成败，但能暴露你一直在回避的问题。</p>
+    <div class="page-head__meta"><span>本地计算 · 不上传数据</span><span>可保存与打印</span><span>约 3 分钟</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool-intro">
+      <span><i class="dot"></i> 分数只是起点</span>
+      <span><i class="dot"></i> 请按保守假设打分</span>
+      <span><i class="dot"></i> 结果自动保存在本机</span>
+    </div>
+
+    <div class="tool-shell" data-tool="project-score">
+      <div>
+        <div class="tool-panel">
+          <h2>八个维度</h2>
+          <p class="panel-lede">0 分表示完全不具备，10 分表示明显优于同行。请回忆真实证据，而不是愿望。</p>
+          <div id="scoreRanges">
+            <div class="range-row"><label>市场需求强度<span class="desc">客户是否已经在为这个问题花钱</span></label><input type="range" min="0" max="10" step="1" value="6" data-score="market" data-default="6"><output>6</output></div>
+            <div class="range-row"><label>启动资金匹配度<span class="desc">可承受的投入与现金流缺口</span></label><input type="range" min="0" max="10" step="1" value="6" data-score="capital" data-default="6"><output>6</output></div>
+            <div class="range-row"><label>能力与资源门槛<span class="desc">你或团队是否具备关键能力</span></label><input type="range" min="0" max="10" step="1" value="5" data-score="skill" data-default="5"><output>5</output></div>
+            <div class="range-row"><label>竞争强度（反向）<span class="desc">10 分表示竞争可控、有差异空间</span></label><input type="range" min="0" max="10" step="1" value="5" data-score="competition" data-default="5"><output>5</output></div>
+            <div class="range-row"><label>复购与持续需求<span class="desc">客户是否会反复购买或长期使用</span></label><input type="range" min="0" max="10" step="1" value="6" data-score="repeat" data-default="6"><output>6</output></div>
+            <div class="range-row"><label>现金流可承受度<span class="desc">账期、库存与垫资压力是否可控</span></label><input type="range" min="0" max="10" step="1" value="5" data-score="cash" data-default="5"><output>5</output></div>
+            <div class="range-row"><label>长期价值<span class="desc">客户、数据与能力是否能积累</span></label><input type="range" min="0" max="10" step="1" value="6" data-score="longterm" data-default="6"><output>6</output></div>
+            <div class="range-row"><label>传承潜力<span class="desc">业务能否脱离创始人独立运转</span></label><input type="range" min="0" max="10" step="1" value="4" data-score="legacy" data-default="4"><output>4</output></div>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn--primary" type="button" data-save>保存评分</button>
+            <button class="btn btn--ghost" type="button" data-reset>重置</button>
+            <button class="btn btn--ghost" type="button" data-print>打印结果</button>
+          </div>
+        </div>
+
+        <div class="tool-panel">
+          <h2>如何解读评分</h2>
+          <p class="panel-lede">分数是自我检查工具，不是投资评级。真正重要的是最低的那两三项。</p>
+          <div class="formula">
+            <div>综合评分 = 八个维度得分的平均值</div>
+            <div><span class="line-label">A（8.0 以上）</span> 值得用 30 天做一次付费验证</div>
+            <div><span class="line-label">B（6.5–7.9）</span> 有条件推进，先补齐最低分维度</div>
+            <div><span class="line-label">C（5.0–6.4）</span> 需要重构假设，不要急着投入资金</div>
+            <div><span class="line-label">D（5.0 以下）</span> 建议换方向，或用更小成本重新验证</div>
+          </div>
+          <p class="field-hint" style="margin-top:14px;">提示：如果“资金匹配”或“现金流”低于 4 分，即使总分很高，也应先缩小规模。现金流问题不会因为需求强而自动消失。</p>
+        </div>
+      </div>
+
+      <aside class="tool-result" aria-live="polite">
+        <p class="eyebrow is-light">综合评分</p>
+        <div id="scoreTotal" style="font-family:var(--font-serif);font-size:56px;line-height:1;color:#fff;margin:8px 0 4px;">--</div>
+        <p id="scoreLevel" style="font-size:13px;color:var(--gold-bright);margin:0 0 20px;">等待输入</p>
+        <div id="scoreBars"></div>
+        <p style="font-size:11px;line-height:1.7;color:#9fb0bd;margin:18px 0 0;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;">评分仅用于个人决策辅助，不构成投资建议。请结合真实访谈、报价与付费证据使用。</p>
+      </aside>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+factory-ai-retrofit          secs=15 pricing=True d90=True sens=True src=4
+machine-vision               secs=15 pricing=True d90=True sens=True src=3
+predictive-maintenance       secs=15 pricing=True d90=True sens=True src=3
+ai-knowledge-base            secs=15 pricing=True d90=True sens=True src=3
+ai-customer-service          secs=15 pricing=True d90=True sens=True src=4
+home-elderly-care            secs=15 pricing=True d90=True sens=True src=4
+home-aging-renovation        secs=15 pricing=True d90=True sens=True src=3
+rehab-equipment              secs=15 pricing=True d90=True sens=True src=3
+agri-processing              secs=15 pricing=True d90=True sens=True src=5
+local-food-brand             secs=15 pricing=True d90=True sens=True src=4
+cold-chain                   secs=15 pricing=True d90=True sens=True src=4
+industrial-energy-saving     secs=15 pricing=True d90=True sens=True src=4
+storage-om                   secs=15 pricing=True d90=True sens=True src=4
+industrial-parts-supply      secs=15 pricing=True d90=True sens=True src=4
+vocational-training          secs=15 pricing=True d90=True sens=True src=4
+enterprise-digital-training  secs=15 pricing=True d90=True sens=True src=4

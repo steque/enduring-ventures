@@ -1,0 +1,73 @@
+<header class="page-head">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑">
+      <a href="../index.html">首页</a><span class="sep">/</span>
+      <a href="index.html">创业工具箱</a><span class="sep">/</span>
+      <span>启动资金计算器</span>
+    </nav>
+    <p class="eyebrow">Toolkit · 02</p>
+    <h1>创业启动资金计算器</h1>
+    <p class="lede">启动资金不是首批设备，而是“从筹备到现金流转正”需要垫付的全部现金。把押金、筹备期工资与流动资金一起算进去。</p>
+    <div class="page-head__meta"><span>本地计算 · 不上传数据</span><span>含建议储备金</span><span>约 5 分钟</span></div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool-intro">
+      <span><i class="dot"></i> 金额单位为人民币元</span>
+      <span><i class="dot"></i> 默认值仅为演示</span>
+      <span><i class="dot"></i> 支持保存与打印</span>
+    </div>
+
+    <div class="tool-shell" data-tool="startup-budget">
+      <div>
+        <div class="tool-panel">
+          <h2>一次性投入与筹备支出</h2>
+          <p class="panel-lede">按询价上限填写，并预留 10% 的安装调试与超支空间。</p>
+          <div class="field-grid">
+            <div class="field"><label>月租金 <span class="hint">元/月</span></label><input id="bRent" type="number" min="0" step="500" value="8000" inputmode="numeric"></div>
+            <div class="field"><label>押金 <span class="hint">按几个月租金</span></label><input id="bDeposit" type="number" min="0" step="1" value="3" inputmode="numeric"></div>
+            <div class="field"><label>装修与无障碍改造 <span class="hint">元</span></label><input id="bRenov" type="number" min="0" step="1000" value="60000" inputmode="numeric"></div>
+            <div class="field"><label>设备与工具 <span class="hint">元</span></label><input id="bEquip" type="number" min="0" step="1000" value="40000" inputmode="numeric"></div>
+            <div class="field"><label>首批库存/原料 <span class="hint">元</span></label><input id="bStock" type="number" min="0" step="1000" value="30000" inputmode="numeric"></div>
+            <div class="field"><label>营销与开业 <span class="hint">元</span></label><input id="bMkt" type="number" min="0" step="1000" value="15000" inputmode="numeric"></div>
+            <div class="field"><label>证照、检测与保险 <span class="hint">元</span></label><input id="bLic" type="number" min="0" step="500" value="8000" inputmode="numeric"></div>
+            <div class="field"><label>每月其他固定支出 <span class="hint">元/月</span></label><input id="bOther" type="number" min="0" step="500" value="3000" inputmode="numeric"></div>
+            <div class="field"><label>筹备期人数 <span class="hint">人</span></label><input id="bStaff" type="number" min="0" step="1" value="3" inputmode="numeric"></div>
+            <div class="field"><label>人均月薪 <span class="hint">元/月（含社保估算）</span></label><input id="bSalary" type="number" min="0" step="500" value="6000" inputmode="numeric"></div>
+            <div class="field"><label>筹备期 <span class="hint">月</span></label><input id="bPrep" type="number" min="0" step="1" value="3" inputmode="numeric"></div>
+            <div class="field"><label>建议流动资金 <span class="hint">月固定支出</span></label><input id="bBuffer" type="number" min="0" step="1" value="6" inputmode="numeric"></div>
+          </div>
+          <div class="tool-actions">
+            <button class="btn btn--primary" type="button" data-save>保存数据</button>
+            <button class="btn btn--ghost" type="button" data-reset>重置</button>
+            <button class="btn btn--ghost" type="button" data-print>打印结果</button>
+          </div>
+        </div>
+
+        <div class="tool-panel">
+          <h2>计算口径</h2>
+          <div class="formula">
+            <div>一次性投入 = 押金 + 装修 + 设备 + 首批库存 + 营销 + 证照</div>
+            <div>筹备期支出 = 筹备期 ×（租金 + 其他固定支出 + 人数 × 人均月薪）</div>
+            <div>启动资金 = 一次性投入 + 筹备期支出</div>
+            <div><strong>建议储备 = 启动资金 + 月固定支出 × 流动资金月数</strong></div>
+          </div>
+          <p class="field-hint" style="margin-top:14px;">未计入客户账期占用的资金。若客户账期 60 天，需额外准备约两个月收入对应的现金。</p>
+        </div>
+      </div>
+
+      <aside class="tool-result" aria-live="polite">
+        <p class="eyebrow is-light">启动资金</p>
+        <div id="budgetTotal" style="font-family:var(--font-serif);font-size:40px;line-height:1.2;color:#fff;margin:8px 0 2px;">—</div>
+        <p id="budgetBreakdown" style="font-size:11.5px;color:#9fb0bd;margin:0 0 18px;">等待输入</p>
+        <p style="font-size:11px;color:var(--gold-bright);margin:0 0 4px;">建议现金储备</p>
+        <div id="budgetReserve" style="font-family:var(--font-serif);font-size:24px;color:#fff;margin-bottom:4px;">—</div>
+        <p style="font-size:11px;color:#9fb0bd;margin:0 0 18px;">月固定支出 <b id="budgetMonthly" style="color:#dce3e8;font-weight:500;">—</b></p>
+        <div id="budgetBars"></div>
+        <p style="font-size:11px;line-height:1.7;color:#9fb0bd;margin:18px 0 0;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;">以上为教学估算，不含税费、贷款利息与个人生活开支。请按本地实际询价调整。</p>
+      </aside>
+    </div>
+  </div>
+</section>
