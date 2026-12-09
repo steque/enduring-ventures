@@ -266,6 +266,16 @@ def md(src):
                 html_table.append("<tr>" + "".join("<td>%s</td>" % inline(c) for c in row) + "</tr>")
             html_table.append("</tbody></table></div>")
             out.append("".join(html_table))
+        elif re.match(r"^[-*] \[[ xX]\] ", line):
+            items = []
+            while i < len(lines) and re.match(r"^[-*] \[[ xX]\] ", lines[i]):
+                done = lines[i][3].lower() == "x"
+                items.append(
+                    '<li class="checklist__item%s">%s</li>'
+                    % (" is-done" if done else "", inline(lines[i][6:].strip()))
+                )
+                i += 1
+            out.append('<ul class="checklist">' + "".join(items) + "</ul>")
         elif re.match(r"^[-*] ", line):
             items = []
             while i < len(lines) and re.match(r"^[-*] ", lines[i]):

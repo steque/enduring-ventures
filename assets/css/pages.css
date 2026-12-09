@@ -297,6 +297,20 @@
 .article-body ul, .article-body ol { margin: 0 0 1.3em; padding-left: 1.35em; }
 .article-body li { font-size: 15px; line-height: 1.9; color: var(--ink-soft); margin: 0.35em 0; }
 .article-body li::marker { color: var(--gold); }
+.article-body .checklist { list-style: none; padding-left: 0; margin: 0 0 1.4em; }
+.article-body .checklist__item { position: relative; padding-left: 26px; }
+.article-body .checklist__item::before {
+  content: "";
+  position: absolute; left: 1px; top: 0.62em;
+  width: 13px; height: 13px;
+  border: 1.5px solid var(--line-strong);
+  border-radius: 3px;
+  background: transparent;
+}
+.article-body .checklist__item.is-done::before {
+  background: var(--gold);
+  border-color: var(--gold);
+}
 .article-body strong { color: var(--ink); font-weight: 600; }
 .article-body a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 .article-body a:hover { color: var(--gold); text-decoration-color: var(--gold); }

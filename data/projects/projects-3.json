@@ -216,7 +216,6 @@
         {
           "title": "《中华人民共和国农产品质量安全法》（2022 年修订）",
           "org": "全国人大常委会",
-          "year": "2022",
           "published": "2022-09-02",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -224,7 +223,6 @@
         {
           "title": "《中华人民共和国食品安全法》（2021 年修正）",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-04-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -232,7 +230,6 @@
         {
           "title": "国务院办公厅：《关于进一步促进农产品加工业发展的意见》（国办发〔2016〕93号）",
           "org": "国务院办公厅",
-          "year": "2016",
           "published": "2016-12",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -240,7 +237,6 @@
         {
           "title": "自然资源部、农业农村部：《关于设施农业用地管理有关问题的通知》（自然资规〔2019〕4号）",
           "org": "自然资源部 / 农业农村部",
-          "year": "2019",
           "published": "2019-12",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -249,7 +245,7 @@
           "title": "国家统计局：粮食与农产品产量统计",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -475,7 +471,6 @@
         {
           "title": "《中华人民共和国食品安全法》（2021 年修正）",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-04-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -483,7 +478,6 @@
         {
           "title": "GB 7718-2011《食品安全国家标准 预包装食品标签通则》",
           "org": "国家卫生健康委员会",
-          "year": "2011",
           "published": "2011-04-20",
           "url": "https://sppt.cfsa.net.cn/",
           "type": "国家标准"
@@ -491,7 +485,6 @@
         {
           "title": "《中华人民共和国商标法》（2019 年修正）",
           "org": "全国人大常委会",
-          "year": "2019",
           "published": "2019-04-23",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -500,7 +493,7 @@
           "title": "国家市场监督管理总局：食品生产许可与监督检查信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
@@ -726,7 +719,6 @@
         {
           "title": "国务院办公厅：《“十四五”冷链物流发展规划》（国办发〔2021〕46号）",
           "org": "国务院办公厅",
-          "year": "2021",
           "published": "2021-12",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -734,7 +726,6 @@
         {
           "title": "《中华人民共和国食品安全法》（2021 年修正）",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-04-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -742,7 +733,6 @@
         {
           "title": "《中华人民共和国道路运输条例》（2022 年修订）",
           "org": "国务院",
-          "year": "2022",
           "published": "2022-03",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -751,7 +741,7 @@
           "title": "国家发展和改革委员会：国家物流枢纽与冷链物流相关政策",
           "org": "国家发展和改革委员会",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.ndrc.gov.cn/",
           "type": "官方资料"
         }
@@ -978,7 +968,6 @@
         {
           "title": "《中华人民共和国节约能源法》（2018 年修正）",
           "org": "全国人大常委会",
-          "year": "2018",
           "published": "2018-10-26",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -986,7 +975,6 @@
         {
           "title": "国务院：《2024—2025 年节能降碳行动方案》（国发〔2024〕12号）",
           "org": "国务院",
-          "year": "2024",
           "published": "2024-05",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -994,7 +982,6 @@
         {
           "title": "《工业节能管理办法》（工业和信息化部令第 33 号）",
           "org": "工业和信息化部",
-          "year": "2016",
           "published": "2016-04-27",
           "url": "https://www.miit.gov.cn/zwgk/zcwj/",
           "type": "官方资料"
@@ -1002,7 +989,6 @@
         {
           "title": "国家发展改革委等：《重点用能产品设备能效先进水平、节能水平和准入水平（2024 年版）》（发改环资规〔2024〕127号）",
           "org": "国家发展和改革委员会",
-          "year": "2024",
           "published": "2024-02",
           "url": "https://www.ndrc.gov.cn/",
           "type": "官方资料"

@@ -380,7 +380,6 @@
         {
           "title": "《保障中小企业款项支付条例》（2025 年修订）",
           "org": "国务院",
-          "year": "2025",
           "published": "2025-03",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -388,7 +387,6 @@
         {
           "title": "国务院办公厅：《“十四五”冷链物流发展规划》（国办发〔2021〕46号）",
           "org": "国务院办公厅",
-          "year": "2021",
           "published": "2021-12",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -396,7 +394,6 @@
         {
           "title": "《中华人民共和国道路运输条例》（2022 年修订）",
           "org": "国务院",
-          "year": "2022",
           "published": "2022-03",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -404,7 +401,6 @@
         {
           "title": "《危险化学品安全管理条例》（2011 年修订）",
           "org": "国务院",
-          "year": "2011",
           "published": "2011-03",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -412,7 +408,6 @@
         {
           "title": "《中华人民共和国发票管理办法》（2023 年修订）",
           "org": "国务院",
-          "year": "2023",
           "published": "2023-07",
           "url": "https://www.chinatax.gov.cn/",
           "type": "官方资料"
@@ -421,7 +416,7 @@
           "title": "国家统计局：社会物流与消费相关统计数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }

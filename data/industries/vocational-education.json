@@ -385,7 +385,6 @@
         {
           "title": "《中华人民共和国职业教育法》（2022 年修订）",
           "org": "全国人大常委会",
-          "year": "2022",
           "published": "2022-04-20",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -393,7 +392,6 @@
         {
           "title": "《中华人民共和国民办教育促进法实施条例》（2021 年修订）",
           "org": "国务院",
-          "year": "2021",
           "published": "2021-04-07",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -401,7 +399,6 @@
         {
           "title": "人力资源社会保障部：《关于健全完善新时代技能人才职业技能等级制度的意见（试行）》",
           "org": "人力资源社会保障部",
-          "year": "2022",
           "published": "2022-03",
           "url": "https://www.mohrss.gov.cn/",
           "type": "官方资料"
@@ -409,7 +406,6 @@
         {
           "title": "《中华人民共和国广告法》（2021 年修正）",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-04-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -417,7 +413,6 @@
         {
           "title": "《中华人民共和国劳动合同法》（2012 年修正）",
           "org": "全国人大常委会",
-          "year": "2012",
           "published": "2012-12-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -426,7 +421,7 @@
           "title": "教育部：职业教育与产教融合政策公开信息",
           "org": "教育部",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.moe.gov.cn/",
           "type": "官方资料"
         }

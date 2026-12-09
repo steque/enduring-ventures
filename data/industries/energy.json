@@ -379,7 +379,6 @@
         {
           "title": "《中华人民共和国能源法》",
           "org": "全国人大常委会",
-          "year": "2024",
           "published": "2024-11-08",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -387,7 +386,6 @@
         {
           "title": "国务院：《2030 年前碳达峰行动方案》（国发〔2021〕23号）",
           "org": "国务院",
-          "year": "2021",
           "published": "2021-10",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -395,7 +393,6 @@
         {
           "title": "国家发展改革委、国家能源局：《关于加快推动新型储能发展的指导意见》（发改能源规〔2021〕1051号）",
           "org": "国家发展改革委 / 国家能源局",
-          "year": "2021",
           "published": "2021-07",
           "url": "https://www.ndrc.gov.cn/",
           "type": "官方资料"
@@ -403,7 +400,6 @@
         {
           "title": "国家能源局：《分布式光伏发电开发建设管理办法》",
           "org": "国家能源局",
-          "year": "2025",
           "published": "2025-01",
           "url": "https://www.nea.gov.cn/",
           "type": "官方资料"
@@ -411,7 +407,6 @@
         {
           "title": "国家发展改革委、国家能源局：《电力现货市场基本规则（试行）》（发改能源规〔2023〕1217号）",
           "org": "国家发展改革委 / 国家能源局",
-          "year": "2023",
           "published": "2023-09",
           "url": "https://www.ndrc.gov.cn/",
           "type": "官方资料"
@@ -420,7 +415,7 @@
           "title": "国家统计局：能源生产与消费统计数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }

@@ -19,7 +19,7 @@ OUT = ROOT / "docs" / "screenshots"
 OUT.mkdir(parents=True, exist_ok=True)
 CACHE = ROOT / "scripts" / ".cache"
 CACHE.mkdir(parents=True, exist_ok=True)
-BASE = "http://localhost:8800"
+BASE = "http://127.0.0.1:8800"
 
 # (文件名, 路径, 宽, 高, 是否手机 iframe)
 SHOTS = [

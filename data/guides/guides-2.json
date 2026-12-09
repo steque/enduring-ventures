@@ -124,7 +124,6 @@
         {
           "title": "《中华人民共和国中小企业促进法》（2017 年修订）",
           "org": "全国人大常委会",
-          "year": "2017",
           "published": "2017-09-01",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -132,7 +131,6 @@
         {
           "title": "国务院：《关于促进中小企业健康发展的指导意见》",
           "org": "国务院",
-          "year": "2019",
           "published": "2019-04",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -141,7 +139,7 @@
           "title": "国家统计局：固定资产投资与价格数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -272,7 +270,6 @@
         {
           "title": "《中华人民共和国会计法》（2024 年修正）",
           "org": "全国人大常委会",
-          "year": "2024",
           "published": "2024-06-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -280,7 +277,6 @@
         {
           "title": "财政部：《企业会计准则——基本准则》（2014 年修改）",
           "org": "财政部",
-          "year": "2014",
           "published": "2014-07-23",
           "url": "https://www.mof.gov.cn/",
           "type": "官方资料"
@@ -289,7 +285,7 @@
           "title": "国家税务总局：纳税申报与发票管理信息",
           "org": "国家税务总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.chinatax.gov.cn/",
           "type": "官方资料"
         }
@@ -429,7 +425,6 @@
         {
           "title": "财政部：《小企业会计准则》（财会〔2011〕17号）",
           "org": "财政部",
-          "year": "2011",
           "published": "2011-10-18",
           "url": "https://www.mof.gov.cn/",
           "type": "官方资料"
@@ -438,7 +433,7 @@
           "title": "国家税务总局：小微企业税费优惠政策",
           "org": "国家税务总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.chinatax.gov.cn/",
           "type": "官方资料"
         },
@@ -446,7 +441,7 @@
           "title": "国家统计局：工业与服务业价格数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -574,7 +569,6 @@
         {
           "title": "财政部：《企业会计准则第 1 号——存货》（财会〔2006〕3号）",
           "org": "财政部",
-          "year": "2006",
           "published": "2006-02-15",
           "url": "https://www.mof.gov.cn/",
           "type": "官方资料"
@@ -582,7 +576,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -591,7 +584,7 @@
           "title": "国家统计局：工业企业存货与应收账款数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -724,7 +717,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -732,7 +724,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -741,7 +732,7 @@
           "title": "国家市场监督管理总局：企业登记与章程备案信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
@@ -869,7 +860,6 @@
         {
           "title": "《中华人民共和国劳动合同法》（2012 年修正）",
           "org": "全国人大常委会",
-          "year": "2012",
           "published": "2012-12-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -877,7 +867,6 @@
         {
           "title": "《中华人民共和国社会保险法》",
           "org": "全国人大常委会",
-          "year": "2010",
           "published": "2010-10-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -886,7 +875,7 @@
           "title": "人力资源和社会保障部：劳动合同与用工政策",
           "org": "人力资源和社会保障部",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.mohrss.gov.cn/",
           "type": "官方资料"
         }
@@ -1019,7 +1008,6 @@
         {
           "title": "《中华人民共和国标准化法》（2017 年修订）",
           "org": "全国人大常委会",
-          "year": "2017",
           "published": "2017-11-04",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -1027,7 +1015,6 @@
         {
           "title": "GB/T 19001-2016《质量管理体系 要求》",
           "org": "国家质量监督检验检疫总局 / 国家标准化管理委员会",
-          "year": "2016",
           "published": "2016-12-30",
           "url": "https://openstd.samr.gov.cn/",
           "type": "国家标准"
@@ -1036,7 +1023,7 @@
           "title": "工业和信息化部：中小企业管理提升相关政策",
           "org": "工业和信息化部",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.miit.gov.cn/zwgk/zcwj/",
           "type": "官方资料"
         }
@@ -1172,7 +1159,6 @@
         {
           "title": "《中华人民共和国商标法》（2019 年修正）",
           "org": "全国人大常委会",
-          "year": "2019",
           "published": "2019-04-23",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -1180,7 +1166,6 @@
         {
           "title": "《中华人民共和国反不正当竞争法》（2019 年修正）",
           "org": "全国人大常委会",
-          "year": "2019",
           "published": "2019-04-23",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -1189,7 +1174,7 @@
           "title": "国家市场监督管理总局：商标与广告合规信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }

@@ -124,7 +124,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -132,7 +131,6 @@
         {
           "title": "《中华人民共和国民法典》（继承编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -140,7 +138,6 @@
         {
           "title": "《中华人民共和国信托法》",
           "org": "全国人大常委会",
-          "year": "2001",
           "published": "2001-04-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -271,7 +268,6 @@
         {
           "title": "《中华人民共和国民法典》（婚姻家庭编、继承编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -279,7 +275,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -287,7 +282,6 @@
         {
           "title": "《中华人民共和国信托法》",
           "org": "全国人大常委会",
-          "year": "2001",
           "published": "2001-04-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -295,7 +289,6 @@
         {
           "title": "中国银保监会：《关于规范信托公司信托业务分类的通知》（银保监规〔2023〕1号）",
           "org": "原中国银保监会",
-          "year": "2023",
           "published": "2023-03-20",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -429,7 +422,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -437,7 +429,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编、婚姻家庭编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -445,7 +436,6 @@
         {
           "title": "《中华人民共和国会计法》（2024 年修正）",
           "org": "全国人大常委会",
-          "year": "2024",
           "published": "2024-06-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -572,7 +562,6 @@
         {
           "title": "《中华人民共和国劳动合同法》（2012 年修正）",
           "org": "全国人大常委会",
-          "year": "2012",
           "published": "2012-12-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -580,7 +569,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -589,7 +577,7 @@
           "title": "国家市场监督管理总局：企业信用与合规信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
@@ -719,7 +707,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -728,7 +715,7 @@
           "title": "工业和信息化部：中小企业创新与创业政策",
           "org": "工业和信息化部",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.miit.gov.cn/zwgk/zcwj/",
           "type": "官方资料"
         },
@@ -736,7 +723,7 @@
           "title": "国家市场监督管理总局：企业登记与经营信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }

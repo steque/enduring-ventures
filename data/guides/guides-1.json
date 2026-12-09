@@ -120,7 +120,6 @@
         {
           "title": "国务院：《关于推动创新创业高质量发展打造“双创”升级版的意见》（国发〔2018〕32号）",
           "org": "国务院",
-          "year": "2018",
           "published": "2018-09",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -129,7 +128,7 @@
           "title": "国家统计局：宏观经济与行业统计数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -251,7 +250,6 @@
         {
           "title": "《中华人民共和国统计法》（2018 年修正）",
           "org": "全国人大常委会",
-          "year": "2018",
           "published": "2018-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -260,7 +258,7 @@
           "title": "国家统计局：统计年鉴与统计公报",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         },
@@ -268,7 +266,7 @@
           "title": "国家市场监督管理总局：企业登记与行业信息查询",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
@@ -392,7 +390,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -400,7 +397,6 @@
         {
           "title": "《保障中小企业款项支付条例》（2025 年修订）",
           "org": "国务院",
-          "year": "2025",
           "published": "2025-03",
           "url": "https://www.gov.cn/zhengce/zhengcewenjianku/",
           "type": "官方资料"
@@ -409,7 +405,7 @@
           "title": "国家统计局：行业与消费统计数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -540,7 +536,6 @@
         {
           "title": "工业和信息化部：《中小企业数字化转型指南》",
           "org": "工业和信息化部",
-          "year": "2022",
           "published": "2022-11",
           "url": "https://www.miit.gov.cn/zwgk/zcwj/",
           "type": "官方资料"
@@ -549,7 +544,7 @@
           "title": "国家统计局：企业数量与行业分布数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -677,7 +672,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -686,7 +680,7 @@
           "title": "国家市场监督管理总局：合同行政监督与商业宣传合规信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
@@ -816,7 +810,6 @@
         {
           "title": "《中华人民共和国价格法》",
           "org": "全国人大常委会",
-          "year": "1997",
           "published": "1997-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -824,7 +817,6 @@
         {
           "title": "《明码标价和禁止价格欺诈规定》（市场监管总局令第 56 号）",
           "org": "国家市场监督管理总局",
-          "year": "2022",
           "published": "2022-04-14",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
@@ -833,7 +825,7 @@
           "title": "国家统计局：工业生产者出厂价格与居民消费价格数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }
@@ -964,7 +956,6 @@
         {
           "title": "《中华人民共和国电子商务法》",
           "org": "全国人大常委会",
-          "year": "2018",
           "published": "2018-08-31",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -972,7 +963,6 @@
         {
           "title": "《中华人民共和国广告法》（2021 年修正）",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-04-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -980,7 +970,6 @@
         {
           "title": "《互联网广告管理办法》",
           "org": "国家市场监督管理总局",
-          "year": "2023",
           "published": "2023-02-25",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
@@ -1105,7 +1094,6 @@
         {
           "title": "《中华人民共和国消费者权益保护法》（2013 年修正）",
           "org": "全国人大常委会",
-          "year": "2013",
           "published": "2013-10-25",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -1113,7 +1101,6 @@
         {
           "title": "《中华人民共和国个人信息保护法》",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-08-20",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -1122,7 +1109,7 @@
           "title": "国家统计局：消费者与服务业统计数据",
           "org": "国家统计局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.stats.gov.cn/sj/",
           "type": "官方统计"
         }

@@ -116,7 +116,6 @@
         {
           "title": "《中华人民共和国民法典》（合同编）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-05-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -125,7 +124,7 @@
           "title": "国家发展和改革委员会：供应链与物流政策",
           "org": "国家发展和改革委员会",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.ndrc.gov.cn/",
           "type": "官方资料"
         }
@@ -253,7 +252,6 @@
         {
           "title": "《中华人民共和国产品质量法》（2018 年修正）",
           "org": "全国人大常委会",
-          "year": "2018",
           "published": "2018-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -261,7 +259,6 @@
         {
           "title": "GB/T 19001-2016《质量管理体系 要求》",
           "org": "国家质量监督检验检疫总局 / 国家标准化管理委员会",
-          "year": "2016",
           "published": "2016-12-30",
           "url": "https://openstd.samr.gov.cn/",
           "type": "国家标准"
@@ -393,7 +390,6 @@
         {
           "title": "《中华人民共和国消费者权益保护法》（2013 年修正）",
           "org": "全国人大常委会",
-          "year": "2013",
           "published": "2013-10-25",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -401,7 +397,6 @@
         {
           "title": "《中华人民共和国个人信息保护法》",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-08-20",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -532,7 +527,6 @@
         {
           "title": "《中华人民共和国专利法》（2020 年修正）",
           "org": "全国人大常委会",
-          "year": "2020",
           "published": "2020-10-17",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -540,7 +534,6 @@
         {
           "title": "《中华人民共和国商标法》（2019 年修正）",
           "org": "全国人大常委会",
-          "year": "2019",
           "published": "2019-04-23",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -549,7 +542,7 @@
           "title": "国家知识产权局：商标、专利与著作权信息",
           "org": "国家知识产权局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.cnipa.gov.cn/",
           "type": "官方资料"
         }
@@ -680,7 +673,6 @@
         {
           "title": "《中华人民共和国数据安全法》",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-06-10",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -688,7 +680,6 @@
         {
           "title": "《中华人民共和国个人信息保护法》",
           "org": "全国人大常委会",
-          "year": "2021",
           "published": "2021-08-20",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -697,7 +688,7 @@
           "title": "工业和信息化部：中小企业数字化转型指南与政策",
           "org": "工业和信息化部",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.miit.gov.cn/zwgk/zcwj/",
           "type": "官方资料"
         }
@@ -827,7 +818,6 @@
         {
           "title": "《中华人民共和国公司法》（2023 年修订）",
           "org": "全国人大常委会",
-          "year": "2023",
           "published": "2023-12-29",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -835,7 +825,6 @@
         {
           "title": "《中华人民共和国劳动合同法》（2012 年修正）",
           "org": "全国人大常委会",
-          "year": "2012",
           "published": "2012-12-28",
           "url": "https://flk.npc.gov.cn/",
           "type": "法律原文"
@@ -844,7 +833,7 @@
           "title": "国家市场监督管理总局：企业治理与登记信息",
           "org": "国家市场监督管理总局",
           "year": "2024",
-          "published": "2024",
+          "published": "",
           "url": "https://www.samr.gov.cn/",
           "type": "官方资料"
         }
